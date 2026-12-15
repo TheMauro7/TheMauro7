@@ -1,66 +1,51 @@
-# Hi 👋, I'm Mauricio Ortiz
+<h1 align="center">Hola, soy Mauricio Ortiz 👋</h1>
+
+<h3 align="center">
+  Frontend Developer | Learning Full Stack Development
+</h3>
+
+<p align="center">
+  Apasionado por la programación y el desarrollo web.
+  Actualmente estoy aprendiendo y construyendo proyectos
+  para mejorar mis habilidades.
+</p>
+
+---
+
+### 👨‍💻 Sobre mí
+
+- 🌱 Actualmente aprendiendo JavaScript y React.
+- ⚛️ Trabajando con Redux Toolkit y Axios.
+- 💻 Desarrollando proyectos web.
+- 🎯 Mi objetivo es convertirme en Full Stack Developer.
+- 📍 México.
+
+### 🛠️ Tecnologías y herramientas
 
 <p align="left">
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="TheMauro7" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,git,github,vscode" />
 </p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://github.com" target="blank">
-    <img align="center" src="https://githubusercontent.com" alt="TheMauro7" height="30" width="40" />
-  </a>
+### 📂 Proyectos destacados
+
+- 🎵 [Music Library](https://github.com/TheMauro7/proyecto-m27)
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=TheMauro7&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://mozilla.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="html5" width="40" height="40" />
-  </a>
-  <a href="https://mozilla.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="css3" width="40" height="40" />
-  </a>
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="git" width="40" height="40" />
-  </a>
-  <a href="https://github.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="github" width="40" height="40" />
-  </a>
-  <a href="https://java.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="java" width="40" height="40" />
-  </a>
-  <a href="https://mozilla.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="javascript" width="40" height="40" />
-  </a>
-  <a href="https://mysql.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="mysql" width="40" height="40" />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="nodejs" width="40" height="40" />
-  </a>
-  <a href="https://react.dev" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="react" width="40" height="40" />
-  </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="sass" width="40" height="40" />
-  </a>
-  <a href="https://typescriptlang.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="typescript" width="40" height="40" />
-  </a>
-  <a href="https://visualstudio.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev" alt="vscode" width="40" height="40" />
-  </a>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMauro7&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p>
-  <img align="left" src="https://vercel.app" alt="TheMauro7" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TheMauro7&theme=tokyonight&hide_border=true" />
 </p>
 
-<p>
-  &nbsp;<img align="center" src="https://vercel.app" alt="TheMauro7" />
-</p>
+---
 
-<p>
-  <img align="center" src="https://herokuapp.com&" alt="TheMauro7" />
+<p align="center">
+  Gracias por visitar mi perfil ❤️
 </p>
